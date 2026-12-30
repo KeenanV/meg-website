@@ -22,7 +22,7 @@
   },
   "private": true,
   "devDependencies": {
-    "firebase-tools": "15.36.0"
+    "firebase-tools": "16.0.1"
   },
   "overrides": {
     "gaxios@6.7.1": {
